@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金科环境 · 销售话术手册 Demo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #007BFF;
+      --light-blue: #e6f2ff;
+      --water-blue: #00a8e8;
+      --text-primary: #333;
+      --text-secondary: #666;
+      --border: #d0e7f9;
+      --wave-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%2300a8e820' d='M0,128L48,138.7C96,149,192,171,288,165.3C384,160,480,128,576,122.7C672,117,768,139,864,149.3C960,160,1056,160,1152,149.3C1248,139,1344,117,1392,106.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+      background-color: white;
+      color: var(--text-primary);
+      line-height: 1.7;
+      padding: 0;
+      margin: 0;
+      background-image: var(--wave-bg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007BFF, #00a8e8);
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+      box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .water-drop-icon {
+      font-size: 1.8rem;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 1.8rem 0 1rem;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 1.4rem;
+    }
+
+    .section-title i {
+      color: var(--water-blue);
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.6rem;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 6px 16px rgba(0, 123, 255, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 123, 255, 0.12);
+    }
+
+    .question {
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+      font-size: 1.1rem;
+    }
+
+    .answer {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      background-color: var(--light-blue);
+      padding: 0.5rem;
+      border-left: 3px solid var(--water-blue);
+      margin: 0.8rem 0;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #999;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .container { padding: 0 1rem; }
+      h1 { font-size: 1.8rem; }
+      .card { padding: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <i class="fas fa-tint water-drop-icon"></i>
+      <h1>金科环境股份有限公司</h1>
+    </div>
+    <p class="subtitle">销售话术手册 · 新水岛再生水解决方案</p>
+  </header>
+
+  <div class="container">
+
+    <!-- 企业端 -->
+    <div class="card">
+      <div class="section-title">
+        <i class="fas fa-building"></i> 企业端
+      </div>
+      <div class="question">
+        Q：新水岛再生水标准产能是5000t/d，有没有针对小一些水量需求客户的新水岛？
+      </div>
+      <div class="answer">
+        A：之所以设计5000t/d产能，是目前公司统筹考虑区域内企业集中使用再生水较为经济的一个方案。<br><br>
+        针对企业内部新水岛，我们在山西阳曲做过2000t/d的新水岛案例，此外公司还在研发2500t/d的新水岛来适配小水量的使用场景。<br><br>
+        如果现阶段确实没有那么大的水量，我们可以预留地块和管道，分期上膜系统设备。
+      </div>
+      <div class="highlight">
+        ✅ 小水量客户可通过“分期建设”实现灵活扩容，降低初期投入压力。
+      </div>
+    </div>
+
+    <!-- 政府端 -->
+    <div class="card">
+      <div class="section-title">
+        <i class="fas fa-landmark"></i> 政府端
+      </div>
+      <div class="question">
+        Q：污水厂日处理能力6万t/d，新水岛取水生产高品质再生水给周边客户使用，并将浓水回流至污水厂，在不影响污水厂运营和排放的条件下，最多可以取多少吨水？浓水回流至哪一个工艺段比较好？
+      </div>
+      <div class="answer">
+        A：通常情况下，在不影响污水厂运营和排放的条件下，6万t/d的污水厂，我们最多取3万t/d，再生水产能2万t/d。当然，具体的水平衡及回流路线还需要根据污水厂进、排水的COD、盐分等控制指标，以及具体处理工艺来精准测算。<br><br>
+        建议浓水回流至生化段或二沉池前，以避免对后续工艺造成冲击。
+      </div>
+      <div class="highlight">
+        🔍 实际取水量需结合水质与工艺定制，确保安全稳定运行。
+      </div>
+    </div>
+
+    <!-- 渠道端 -->
+    <div class="card">
+      <div class="section-title">
+        <i class="fas fa-handshake"></i> 渠道端
+      </div>
+      <div class="question">
+        Q：传统的用水大户行业像化工、印染、热电、PCB、光伏、半导体行业，金科都有涉足，接下来金科计划主攻的行业是哪几个？
+      </div>
+      <div class="answer">
+        A：金科从来不特定地只做某个行业，我们执着于在膜应用深度处理、AI赋能水处理行业，实现高效稳定智能化再生水这个方向深耕。<br><br>
+        当然，某一行业或企业能够持续稳定地用新水岛产出的再生水，也是给我们和客户带来经济效益的必需条件。未来可能会更关注于有稳定或持续增长用水需求的企业，如半导体行业、热电行业，包括现有客户的扩产续购。
+      </div>
+      <div class="highlight">
+        🚀 重点聚焦高价值、高稳定性行业，打造可持续合作生态。
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 金科环境股份有限公司 | 销售支持中心 | 内部资料 · 仅供演示
+  </footer>
+
+</body>
+</html>
